@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python: Zero to Data Science — Interactive Course</title>
+  <meta name="description" content="A complete interactive Python course: theory, real-world exercises, algorithms, clean code, data science and machine learning — with a live Python console in your browser.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;&#128013;&lt;/text&gt;&lt;/svg&gt;">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand"><span class="snake">&#128013;</span>Python: Zero to Data Science</div>
+    <div class="top-progress">
+      <div class="bar"><div id="global-bar"></div></div>
+      <span id="global-pct">0%</span>
+    </div>
+    <nav>
+      <a href="#home">Curriculum</a>
+      <a href="#evaluate">Evaluate</a>
+      <a href="solutions.html" target="_blank">Solutions</a>
+      <button id="toggle-console" title="Open the Python playground console">&#9655; Console</button>
+    </nav>
+    <span id="py-status" class="pystatus">Python: idle (loads on first run)</span>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"><!-- module nav rendered by app.js --></aside>
+    <main id="view">
+      <noscript><p>This course needs JavaScript enabled — the Python console runs in your browser.</p></noscript>
+      <p class="loading-overlay">Loading course&hellip;</p>
+    </main>
+  </div>
+
+  <section id="console-drawer" hidden>
+    <div class="drawer-bar">
+      <span class="title">&#128013; Python Console</span>
+      <span style="color:var(--text-faint)">— a real interpreter; variables persist until you reset</span>
+      <span class="spacer"></span>
+      <button class="btn ghost" id="repl-clear">Clear screen</button>
+      <button class="btn ghost" id="repl-reset">Reset session</button>
+      <button class="btn ghost" id="repl-close">&#10005; Close</button>
+    </div>
+    <pre id="repl-out"></pre>
+    <div class="repl-line">
+      <span class="prompt">&gt;&gt;&gt;</span>
+      <textarea id="repl-in" rows="1" spellcheck="false" placeholder="Type Python and press Enter  (Shift+Enter = new line)"></textarea>
+      <button class="btn run" id="repl-run">Run</button>
+    </div>
+  </section>
+
+  <!-- Order matters: registry -> content -> runtime -> app -->
+  <script src="js/registry.js"></script>
+  <script src="js/content/part1-foundations.js"></script>
+  <script src="js/content/part2-core.js"></script>
+  <script src="js/content/part3-applied.js"></script>
+  <script src="js/content/part4-craft.js"></script>
+  <script src="js/content/part5-data.js"></script>
+  <script src="js/content/part6-ml.js"></script>
+  <script src="js/pyconsole.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

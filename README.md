@@ -2,7 +2,8 @@
 
 A complete, self-contained Python course as a local web app: deep theory, 64 real-world
 exercises with auto-checking tests, a live Python console (real CPython via WebAssembly),
-progress tracking with grading, and a separate solutions page with explanations.
+progress tracking with grading, and a separate solutions page with explanations. 
+#### Built with Claude Code Fable 5
 
 ## Quick start
 
